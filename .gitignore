@@ -1,6 +1,5 @@
 venv/
-*.pyc
 __pycache__/
+*.pyc
 .env
-models/*.onnx
-models/*.tflite
+.DS_Store

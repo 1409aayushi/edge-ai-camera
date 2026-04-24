@@ -1,0 +1,38 @@
+# =========================
+# API Configuration
+# =========================
+api:
+  host: "0.0.0.0"
+  port: 5000
+  endpoint: "/detect"
+
+# =========================
+# Camera Configuration
+# =========================
+camera:
+  source: 0          # 0 = default webcam
+  width: 640
+  height: 480
+  fps: 30
+
+# =========================
+# Pipeline Configuration
+# =========================
+pipeline:
+  interval: 1        # seconds between inference cycles
+  max_retries: 3
+
+# =========================
+# Detection Configuration
+# =========================
+detection:
+  model_type: "dummy"   # dummy | yolo | tflite
+  confidence_threshold: 0.8
+
+# =========================
+# Logging Configuration
+# =========================
+logging:
+  level: "INFO"         # DEBUG | INFO | WARNING | ERROR
+  save_to_file: false
+  log_file: "logs/app.log"
